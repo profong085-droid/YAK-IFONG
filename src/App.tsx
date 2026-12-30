@@ -95,14 +95,14 @@ function Icon({ name, size = 22 }: { name: IconName; size?: number }) {
   );
 }
 
-function Wordmark() {
+function Wordmark({ light = false }: { light?: boolean }) {
   return (
     <img
       className="brand-logo"
-      src="/images/brand/yak-logo.png"
-      alt="YAK"
-      width={800}
-      height={499}
+      src={light ? "/images/brand/ifong-x-yak-logo-light.png" : "/images/brand/ifong-x-yak-logo.png"}
+      alt="iFONG x YAK"
+      width={1469}
+      height={399}
     />
   );
 }
@@ -919,7 +919,15 @@ export default function App() {
         </section>
         <section className="closing-note reveal">
           <span className="eyebrow">A LITTLE MORE YOU. EVERY SINGLE DAY.</span>
-          <h2>IFONG.</h2>
+          <h2 className="closing-logo-heading">
+            <img
+              className="closing-logo"
+              src="/images/brand/ifong-x-yak-logo.png"
+              alt="iFONG x YAK"
+              width={1469}
+              height={399}
+            />
+          </h2>
           <a className="rounded-button" href="#collection">
             Find your everyday <Icon name="arrow" size={19} />
           </a>
@@ -977,7 +985,7 @@ export default function App() {
         </div>
         <div className="footer-top">
           <a href="#collection" className="brand" aria-label="Back to collection">
-            <Wordmark />
+            <Wordmark light />
           </a>
           <p className="ifong-wordmark">
             <span>i</span>FONG

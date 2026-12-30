@@ -1,13 +1,14 @@
-@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700&family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@400;500;600;650;700;750;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700&family=Kantumruy+Pro:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "DM Sans", sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Kantumruy Pro", sans-serif;
+  --font-display: "Space Grotesk", "Kantumruy Pro", sans-serif;
 }
 
 @layer base {
   :root {
-    font-family: "DM Sans", sans-serif;
+    font-family: var(--font-sans);
     color: #242520;
     background: #fcfcf9;
     font-synthesis: none;
@@ -79,12 +80,12 @@
 }
 .brand-logo {
   display: block;
-  width: 78px;
+  width: 138px;
   height: auto;
   object-fit: contain;
 }
 .footer .brand-logo {
-  filter: brightness(0) invert(1);
+  width: 132px;
 }
 .header nav {
   display: flex;
@@ -210,11 +211,11 @@
   z-index: 1;
 }
 .hero-heading h1 {
-  font-family: "Manrope", sans-serif;
+  font-family: var(--font-display);
   font-size: clamp(32px, 3.5vw, 55px);
-  line-height: 1.15;
+  line-height: 1.12;
   font-weight: 500;
-  letter-spacing: -0.055em;
+  letter-spacing: -0.04em;
 }
 .hero-heading h1 span {
   color: #73716f;
@@ -802,12 +803,12 @@
   font-weight: 550;
 }
 .section-heading h2 {
-  font-family: "Manrope", sans-serif;
+  font-family: var(--font-display);
   font-size: 47px;
   font-weight: 500;
-  letter-spacing: -0.055em;
+  letter-spacing: -0.04em;
   margin: 12px 0 9px;
-  line-height: 1.2;
+  line-height: 1.16;
 }
 .section-heading h2 > span {
   color: #819473;
@@ -917,10 +918,10 @@
   font-size: 7px;
 }
 .look-details h3 {
-  font-family: "Manrope", sans-serif;
+  font-family: var(--font-display);
   font-size: 30px;
   font-weight: 500;
-  letter-spacing: -0.05em;
+  letter-spacing: -0.035em;
   margin-top: 20px;
 }
 .look-details > p {
@@ -1051,11 +1052,11 @@
   color: #6b765f;
 }
 .story-copy h2 {
-  font-family: "Manrope", sans-serif;
+  font-family: var(--font-display);
   font-size: clamp(31px, 3.3vw, 49px);
   font-weight: 500;
-  line-height: 1.23;
-  letter-spacing: -0.055em;
+  line-height: 1.18;
+  letter-spacing: -0.04em;
   margin: 23px 0;
 }
 .story-copy > p {
@@ -1082,10 +1083,10 @@
   gap: 9px;
 }
 .fabric-facts strong {
-  font-family: "Manrope", sans-serif;
+  font-family: var(--font-display);
   font-size: 26px;
   font-weight: 500;
-  letter-spacing: -0.05em;
+  letter-spacing: -0.035em;
 }
 .fabric-facts span {
   font-size: 6px;
@@ -1102,11 +1103,22 @@
   color: #8b8c7b;
 }
 .closing-note h2 {
-  font-family: "Manrope", sans-serif;
+  font-family: var(--font-display);
   font-size: clamp(40px, 5vw, 72px);
-  letter-spacing: -0.065em;
+  letter-spacing: -0.045em;
   font-weight: 500;
   margin: 18px 0 28px;
+}
+.closing-note h2.closing-logo-heading {
+  display: flex;
+  justify-content: center;
+  margin: 22px 0 32px;
+}
+.closing-logo {
+  display: block;
+  width: min(360px, 82vw);
+  height: auto;
+  object-fit: contain;
 }
 .rounded-button {
   display: inline-flex;
@@ -1142,7 +1154,7 @@
   letter-spacing: -0.04em;
 }
 .footer-top > .ifong-wordmark {
-  font-family: "Barlow Condensed", "Manrope", sans-serif;
+  font-family: "Barlow Condensed", var(--font-display);
   font-weight: 700;
   font-style: italic;
   letter-spacing: 0.035em;
@@ -1449,7 +1461,7 @@
   z-index: 2;
 }
 .zoom-title-info h3 {
-  font-family: "Manrope", sans-serif;
+  font-family: var(--font-display);
   color: #f7f7f2;
   font-size: 15px;
   font-weight: 600;
@@ -1531,9 +1543,9 @@
   color: #7f8672;
 }
 .product-info h2 {
-  font-family: "Manrope", sans-serif;
+  font-family: var(--font-display);
   font-size: 29px;
-  letter-spacing: -0.05em;
+  letter-spacing: -0.035em;
   line-height: 1.15;
   margin: 11px 0 15px;
   font-weight: 500;
@@ -1783,7 +1795,7 @@
 }
 .values-strip .brand-logo {
   margin-left: 30px;
-  width: 55px;
+  width: 102px;
 }
 .footer-bottom > a {
   color: #b3bfa4;
@@ -1808,10 +1820,10 @@
   color: #89917a;
 }
 .bag-heading h2 {
-  font-family: "Manrope", sans-serif;
+  font-family: var(--font-display);
   font-size: 35px;
   font-weight: 500;
-  letter-spacing: -0.05em;
+  letter-spacing: -0.035em;
   margin: 12px 0 27px;
 }
 .bag-heading sup {
@@ -1920,10 +1932,10 @@
   font-size: 7px;
 }
 .search-panel h2 {
-  font-family: "Manrope", sans-serif;
+  font-family: var(--font-display);
   font-weight: 500;
   font-size: 30px;
-  letter-spacing: -0.05em;
+  letter-spacing: -0.035em;
   margin: 12px 0 25px;
 }
 .search-input {
@@ -1995,12 +2007,12 @@
   text-align: left;
   padding: 25px 0;
   border-bottom: 1px solid #dbe1d1;
-  font-family: "Manrope", sans-serif;
+  font-family: var(--font-display);
   font-size: 26px;
-  letter-spacing: -0.05em;
+  letter-spacing: -0.035em;
 }
 .mobile-menu > button > span {
-  font-family: "DM Sans", sans-serif;
+  font-family: var(--font-sans);
   color: #939b85;
   font-size: 8px;
   letter-spacing: 0;
@@ -2173,7 +2185,7 @@
 }
 @media (max-width: 700px) {
   .brand-logo {
-    width: 60px;
+    width: 108px;
   }
   .values-strip .brand-logo {
     display: none;
@@ -2547,6 +2559,12 @@
     font-size: 42px;
     margin-bottom: 25px;
   }
+  .closing-note h2.closing-logo-heading {
+    margin: 18px 0 26px;
+  }
+  .closing-logo {
+    width: min(290px, 82vw);
+  }
   .rounded-button {
     padding: 13px 21px;
     font-size: 10px;
@@ -2564,7 +2582,7 @@
     padding-bottom: 12px;
   }
   .footer-top .brand {
-    width: 48px;
+    width: 96px;
     margin-top: 0;
   }
   .footer-top .brand-logo {
